@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Cantante extends Model
 {
-    protected $table = 'cantante';
+    protected $table = 'cantantes';
 
     protected $fillable = [
         'nombre_artistico',

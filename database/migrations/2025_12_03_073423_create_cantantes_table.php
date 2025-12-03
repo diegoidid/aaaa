@@ -11,7 +11,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('cantante', function (Blueprint $table) {
+        Schema::create('cantantes', function (Blueprint $table) {
             $table->id();
             $table->string('nombre_artistico');
             $table->date('fecha_nacimiento');

@@ -4,7 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
-class CancionController extends Model
+class Cancion extends Model
 {
     protected $table = 'canciones';
 

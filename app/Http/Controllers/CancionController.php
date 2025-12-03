@@ -21,16 +21,15 @@ class CancionController extends Controller
 
     public function readAll() {
         $cancion = Cancion::all();
-        return response()->json(Cantante::with('canciones')->findorfail($id));
+        return response()->json($cancion);
     }
 
     public function create(Request $request) {
 
         $data = $request->validate([
-
             'nombre' => 'required|string|max:255',
             'descripcion' => 'nullable|string',
-            'cantante_id' => 'required|exists:cantante,id',
+            'cantante_id' => 'required|exists:cantantes,id',
         ]);
 
         $cancion = Cancion::create($data);

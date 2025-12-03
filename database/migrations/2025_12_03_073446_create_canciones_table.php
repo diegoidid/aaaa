@@ -16,7 +16,7 @@ return new class extends Migration
             $table->id();
             $table->string('nombre')->unique();
             $table->string('descripcion')->nullable();
-            $table->foreignId('cantante_id')->constrained('cantante');
+            $table->foreignId('cantante_id')->constrained('cantantes');
             $table->timestamps();
         });
     }
